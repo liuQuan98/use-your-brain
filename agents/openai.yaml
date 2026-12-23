@@ -1,0 +1,14 @@
+interface:
+  display_name: Use Your Brain
+  short_description: Delegate execution while keeping the ideas yours
+  default_prompt: Use $use-your-brain in assistant mode. Handle the practical work
+    and leave original hypotheses to me.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
