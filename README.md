@@ -2,7 +2,7 @@
 
 **This is no longer a skill issue. Your agency is at risk.**
 
-An opt-in agent skill for people who enjoy figuring things out and have never once enjoyed fixing a CUDA installation.
+An opt-in agent skill for people who enjoy figuring things out and have never once enjoyed fixing a CUDA installation. The agent willingly accepts mechanical and repetitive workload but refuses to rob the joy of intellectual work from you, such as coming up with an explanation or proposing a new idea. It comes with strength hierarchies so you may progressively take back what was yours.
 
 | You ask | The agent responds |
 |---|---|
@@ -54,3 +54,7 @@ Illustrative exchanges, all in the strictest mode.
 **You** — Think harder.
 
 **Agent** — Excellent suggestion. Please proceed.
+
+## Acknowledgment
+
+Huge thanks to GPT-6.3 for the discussion that spurred this hilarious idea.
